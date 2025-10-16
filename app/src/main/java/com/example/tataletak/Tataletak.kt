@@ -131,6 +131,12 @@ fun TataLetakBoxColumnRow(modifier: Modifier = Modifier) {
                 .height(height = 300.dp)
                 .background(color = Color.Cyan),
             contentAlignment = Alignment.Center
-        )
+        ) {
+            Image(
+                painter = gambar,
+                contentDescription = null,
+                contentScale = ContentScale.Fit
+            )
+        }
     }
 }
