@@ -20,8 +20,11 @@ class MainActivity : ComponentActivity() {
         setContent {
             TataLetakTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    TataLetakBoxColumnRow(
+                        modifier = Modifier.padding( paddingValues = innerPadding)
+                    )
                     Greeting(
-                        name = "Dzakiyah",
+                        name = "Android",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -33,7 +36,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
-        text = "Holla $name!",
+        text = "Halo $name!",
         modifier = modifier
     )
 }
@@ -42,6 +45,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     TataLetakTheme {
-        Greeting("Dzakiyah")
+        Greeting("Android")
     }
 }
