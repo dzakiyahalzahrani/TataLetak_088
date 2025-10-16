@@ -97,6 +97,7 @@ fun TataLetakRowColumn(modifier: Modifier = Modifier) {
     }
 }
 
+
 @Composable
 fun TataLetakBoxColumnRow(modifier: Modifier = Modifier) {
     val gambar = painterResource(id = R.drawable.notasibalok)
